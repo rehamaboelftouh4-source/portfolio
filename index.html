@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=894fa0fb-7252-4947-965d-f5d9acae3dc0
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reham Abo Elftouh — Video, Voice Over, Web Design & Translation</title>
+<meta name="description" content="Reham Abo Elftouh — Video & Voice Over, Web Design, Virtual Assistance & QA, Arabic ⇄ English Translation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f0e10; --bg2:#161317; --card:#1b171c; --line:rgba(224,168,153,.18);
+  --burgundy:#6d1220; --burgundy2:#8a1e2d; --rose:#e0a899; --rose2:#d99a8a; --cream:#f5ece8; --muted:#b8a8a4;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--cream);font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.65;font-weight:300}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif;font-weight:600;line-height:1.15}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:.72rem;color:var(--rose);font-weight:600}
+section{padding:96px 0}
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head h2{font-size:clamp(2rem,4.5vw,3rem);margin:14px 0 12px}
+.sec-head p{color:var(--muted)}
+/* Nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(15,14,16,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}
+.logo{font-family:'Playfair Display',serif;font-size:1.35rem}.logo span{color:var(--rose)}
+.navlinks{display:flex;gap:28px;font-size:.9rem;color:var(--muted)}
+.navlinks a:hover{color:var(--rose)}
+@media(max-width:720px){.navlinks{display:none}}
+/* Hero */
+.hero{padding:120px 0 100px;background:radial-gradient(900px 500px at 85% -10%,rgba(138,30,45,.45),transparent 60%),radial-gradient(700px 420px at -10% 110%,rgba(224,168,153,.14),transparent 60%),var(--bg)}
+.hero h1{font-size:clamp(2rem,6vw,4.2rem);margin:18px 0;white-space:nowrap}
+.hero h1 em{color:var(--rose);font-style:italic}
+.hero .offer{font-size:clamp(1.05rem,2.4vw,1.35rem);color:var(--muted);max-width:640px}
+.cta{display:flex;gap:16px;flex-wrap:wrap;margin-top:40px}
+.btn{display:inline-block;padding:15px 32px;border-radius:999px;font-weight:600;font-size:.95rem;transition:.25s}
+.btn-primary{background:linear-gradient(135deg,var(--burgundy2),var(--burgundy));color:#fff;border:1px solid rgba(224,168,153,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(138,30,45,.45)}
+.btn-ghost{border:1px solid var(--line);color:var(--cream)}
+.btn-ghost:hover{border-color:var(--rose);color:var(--rose)}
+.hero-meta{margin-top:56px;display:flex;gap:44px;flex-wrap:wrap;color:var(--muted);font-size:.9rem}
+.hero-meta b{display:block;font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--cream)}
+/* Cards / grids */
+.grid{display:grid;gap:24px}
+.g4{grid-template-columns:repeat(4,1fr)} .g3{grid-template-columns:repeat(3,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:960px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.g4,.g3,.g2{grid-template-columns:1fr}section{padding:64px 0}}
+.card{background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:20px;padding:34px 28px;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:rgba(224,168,153,.45)}
+.card .num{font-family:'Playfair Display',serif;color:var(--rose);font-size:1rem;letter-spacing:.2em}
+.card h3{font-size:1.45rem;margin:16px 0 10px}
+.card p{color:var(--muted);font-size:.95rem}
+.card ul{list-style:none;margin-top:16px;color:var(--muted);font-size:.9rem}
+.card li{padding:5px 0;border-top:1px solid rgba(255,255,255,.05)}
+.card li::before{content:"— ";color:var(--rose)}
+/* Work */
+.work{background:var(--bg2);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.25s}
+.work:hover{transform:translateY(-4px);border-color:rgba(224,168,153,.45)}
+.work img{width:100%;height:210px;object-fit:cover;display:block}
+.work .body{padding:26px}
+.work h3{font-size:1.3rem;margin:8px 0}
+.work p{color:var(--muted);font-size:.93rem}
+.tag{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--rose);font-weight:600}
+.link{display:inline-block;margin-top:16px;color:var(--rose);font-weight:600;font-size:.92rem}
+.link:hover{text-decoration:underline}
+video{width:100%;border-radius:20px;border:1px solid var(--line);background:#000;display:block;aspect-ratio:16/9;object-fit:cover}
+.vid h3{font-size:1.35rem;margin:20px 0 6px}.vid p{color:var(--muted);font-size:.94rem}
+.alt{background:linear-gradient(180deg,transparent,rgba(109,18,32,.16),transparent)}
+/* Why / results */
+.why{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+@media(max-width:860px){.why{grid-template-columns:1fr}}
+.why p{color:var(--muted);margin-bottom:18px}
+.fact{border-left:2px solid var(--burgundy2);padding:6px 0 6px 22px;margin-bottom:26px}
+.fact b{font-family:'Playfair Display',serif;font-size:1.2rem;display:block}
+.fact span{color:var(--muted);font-size:.94rem}
+.result{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px 28px}
+.result b{font-family:'Playfair Display',serif;font-size:2.1rem;color:var(--rose);display:block}
+.result p{color:var(--muted);font-size:.94rem;margin-top:8px}
+/* Background */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 48px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--cream);border-radius:999px;padding:8px 16px;font-size:.88rem}
+.timeline{border-left:2px solid var(--burgundy2);margin:24px 0 56px;padding-left:28px}
+[dir="rtl"] .timeline{border-left:none;border-right:2px solid var(--burgundy2);padding-left:0;padding-right:28px}
+.tl-item{position:relative;padding-bottom:30px}
+.tl-item::before{content:"";position:absolute;left:-37px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--rose);border:3px solid var(--bg)}
+[dir="rtl"] .tl-item::before{left:auto;right:-37px}
+.tl-date{color:var(--rose);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.tl-item h3{font-size:1.3rem;margin:6px 0 4px}
+.tl-org{color:var(--cream);font-weight:500}
+.tl-item p{color:var(--muted);font-size:.95rem;max-width:760px}
+.bg-head{font-size:clamp(1.6rem,3.5vw,2.2rem);margin:8px 0 6px}
+/* Contact */
+.contact{text-align:center;background:radial-gradient(800px 420px at 50% 120%,rgba(138,30,45,.5),transparent 65%)}
+.contact h2{font-size:clamp(2.2rem,5.5vw,3.6rem);margin:16px 0}
+.contact p{color:var(--muted);max-width:560px;margin:0 auto}
+.contact .cta{justify-content:center}
+.contact-lines{margin-top:40px;color:var(--muted);font-size:.98rem;line-height:2}
+.contact-lines a{color:var(--rose)}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+[dir="rtl"] body{font-family:Cairo,system-ui,sans-serif}[dir="rtl"] h1,[dir="rtl"] h2,[dir="rtl"] h3{font-family:Cairo,sans-serif}[dir="rtl"] .eyebrow{letter-spacing:0}[dir="rtl"] .fact{border-left:none;border-right:2px solid var(--burgundy2);padding:6px 22px 6px 0}</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top">Reham <span>Abo Elftouh</span></a>
+  <button id="langToggle" onclick="toggleLang()" style="background:transparent;border:1px solid var(--line);color:var(--rose);padding:8px 16px;border-radius:999px;cursor:pointer;font-weight:600">EN | عربي</button><div class="navlinks">
+    <a href="#about">About Me</a><a href="#services">Services</a><a href="#work">Work</a><a href="#videos">Videos</a>
+    <a href="#websites">Websites</a><a href="#why">Why Me</a><a href="#contact">Contact</a>
+  </div>
+</div></nav>
+
+<!-- 1 HERO -->
+<header class="hero" id="top"><div class="wrap">
+  <img src="reham.jpg" alt="Reham Abo Elftouh" style="float:right;width:320px;height:400px;object-fit:cover;object-position:top center;border-radius:24px;border:3px solid var(--rose);margin:0 0 24px 32px">
+  <p class="eyebrow">Video · Voice Over · Web Design · Translation</p>
+  <h1>Reham <em>Abo Elftouh</em></h1>
+  <p class="offer">I help businesses look and sound professional — explainer videos, broadcast-quality voice over, elegant websites, and Arabic ⇄ English content that reads native in both languages.</p>
+  <div class="cta">
+    <a class="btn btn-primary" href="https://wa.me/201017051237" target="_blank" rel="noopener">Chat on WhatsApp</a>
+    <a class="btn btn-ghost" href="#work">View My Work ↓</a>
+  </div>
+  <div class="hero-meta">
+    <div><b>AR ⇄ EN</b>Native Arabic · C1 English</div>
+    <div><b>Amazon Egypt</b>QA &amp; content background</div>
+    <div><b>US &amp; Canada</b>Clients served remotely</div>
+  </div>
+</div></header>
+
+
+<!-- ABOUT ME -->
+<section id="about"><div class="wrap">
+  <div class="sec-head"><p class="eyebrow">About Me</p><h2>About Me</h2>
+  <p>Professional background, experience, and qualifications.</p></div>
+  <div class="why" style="margin-bottom:56px">
+    <div>
+      <p>I am Reham Abo Elftouh, a bilingual creator and freelancer working in video, voice over, web design, virtual assistance, QA, and Arabic ⇄ English translation.</p>
+      <p>Investigation Specialist at Amazon Egypt since May 2023, resolving complex product-detail-page abuse cases end to end: identifying the defect, correcting it, and coaching colleagues as the point of contact for quality. Earlier quality review and customer service at Concentrix, plus digital marketing, recruitment screening and procurement. Also freelance virtual assistant for US clients and founder of Aurelia House. Native Arabic, English C1.</p>
+    </div>
+    <div><img src="reham.jpg" alt="Reham Abo Elftouh" style="width:100%;max-width:380px;height:460px;object-fit:cover;object-position:top center;border-radius:24px;border:3px solid var(--rose);display:block;margin:0 auto"></div>
+  </div>
+
+  <p class="eyebrow">Professional Background</p>
+  <h3 class="bg-head">Core Competencies</h3>
+  <div class="chips">
+    <span class="chip">Investigation &amp; Case Resolution</span><span class="chip">Compliance &amp; Policy Review</span><span class="chip">Quality Assurance &amp; Defect Review</span><span class="chip">Coaching &amp; Team Support</span><span class="chip">Customer Service</span><span class="chip">Conflict Resolution</span><span class="chip">Virtual Assistance</span><span class="chip">Email &amp; Calendar Management</span><span class="chip">Executive Support</span><span class="chip">Client Communication</span><span class="chip">CRM &amp; Data Entry</span><span class="chip">Content Creation &amp; Story Writing</span><span class="chip">Arabic-English Translation</span><span class="chip">Social Media Moderation</span><span class="chip">Digital Marketing &amp; Lead Generation</span><span class="chip">Telemarketing &amp; Candidate Screening</span><span class="chip">Procurement &amp; Vendor Coordination</span><span class="chip">Website Creation</span><span class="chip">Voice Over</span><span class="chip">Online Publishing</span><span class="chip">Remote Collaboration</span>
+  </div>
+  <h3 class="bg-head">Experience</h3>
+  <div class="timeline">
+    <div class="tl-item"><p class="tl-date">May 2023 — Present</p><h3>Investigation Specialist</h3><p class="tl-org">Amazon Egypt, Alexandria, Egypt</p><p>Resolve complex product-detail-page (PDP) abuse cases, identifying the error and fixing it; warn or notify the seller responsible; serve as POC for quality and defects; analyse errors, correct defects and coach colleagues to prevent recurrence.</p></div>
+    <div class="tl-item"><p class="tl-date">2026 — Present</p><h3>Founder — Content Creator &amp; Story Writer</h3><p class="tl-org">Aurelia House (Startup)</p><p>Write stories and create content; publish books and planners online; manage online presence, promotion and audience engagement.</p></div>
+    <div class="tl-item"><p class="tl-date">2026 — Present</p><h3>Project Contributor</h3><p class="tl-org">Nexus Leads Solutions (Early-Stage Project)</p><p>Contribute to an early-stage lead-generation project, supporting client communication and outreach; assist with follow-up and workflow organisation as the project develops.</p></div>
+    <div class="tl-item"><p class="tl-date">2023 — Present</p><h3>Digital Services Freelancer</h3><p class="tl-org">Remote</p><p>Create websites and provide voice-over services for online clients; content creation, story writing, Arabic-English translation and social media support; online publishing and remote communication.</p></div>
+    <div class="tl-item"><p class="tl-date">5 Months</p><h3>Virtual Assistant</h3><p class="tl-org">US Client (Remote)</p><p>Managed email correspondence, scheduling, documentation and executive support.</p></div>
+    <div class="tl-item"><p class="tl-date">Apr 2022 — Apr 2023</p><h3>Customer Service</h3><p class="tl-org">Concentrix, Alexandria, Egypt</p><p>Handled customer inquiries and resolved issues in a timely manner; updated customer records and communication flows using CRM; acted as delegate for the team leader and supported quality tasks.</p></div>
+    <div class="tl-item"><p class="tl-date">Nov 2021 — Feb 2022</p><h3>Telemarketing &amp; Recruitment Agent</h3><p class="tl-org">Proper Business Solution (PBS), Alexandria, Egypt</p><p>Sourced, cold-called and screened contacts to generate leads; assessed applicants' English fluency in preliminary screenings.</p></div>
+    <div class="tl-item"><p class="tl-date">Jul 2021 — Oct 2021</p><h3>Vice President of Procurement Team</h3><p class="tl-org">Rakha Pharma, Alexandria, Egypt</p><p>Managed vendor and supplier relationships and coordinated procurement cycles.</p></div>
+    <div class="tl-item"><p class="tl-date">May 2021 — 2024</p><h3>Digital Marketing &amp; Social Media Moderator</h3><p class="tl-org">Belleni Company, Alexandria, Egypt</p><p>Managed social media channels, community engagement and content publishing; supported lead-generation campaigns and grew organic reach.</p></div>
+  </div>
+  <h3 class="bg-head">Education &amp; Certifications</h3>
+  <div class="grid g2" style="margin-bottom:56px">
+    <article class="card"><h3>Bachelor of Science in Botany and Microbiology</h3><p>Kafr Elsheikh University, Kafr Elsheikh, Egypt · 2017 — 2021</p></article>
+    <article class="card"><h3>Arabic Quality Assurance Lead — Qualification</h3><p>SME Careers (SuperAnnotate) · Dec 2026</p><p>Passed the qualification exam and interview for QA Lead on Arabic AI-training data. Qualified and awaiting project assignment.</p></article>
+  </div>
+</div></section>
+
+<!-- 2 SERVICES -->
+<section id="services"><div class="wrap">
+  <div class="sec-head"><p class="eyebrow">01 — Services</p><h2>What I can do for you</h2>
+  <p>Four services, one standard: polished, on-brief, and delivered ready to publish.</p></div>
+  <div class="grid g4">
+    <article class="card"><p class="num">01</p><h3>Video &amp; Voice Over</h3>
+      <p>Animated explainers and agency promos with clean, broadcast-mastered narration in Arabic and English.</p>
+      <ul><li>Whiteboard explainers</li><li>Agency promo videos</li><li>Commercial voice over</li></ul></article>
+    <article class="card"><p class="num">02</p><h3>Web Design</h3>
+      <p>Responsive B2B and service websites with clear packages and booking-ready layouts.</p>
+      <ul><li>Agency websites</li><li>Service templates</li><li>Mobile UI design</li></ul></article>
+    <article class="card"><p class="num">03</p><h3>VA &amp; QA</h3>
+      <p>Virtual assistance and quality review backed by an Amazon Egypt QA background.</p>
+      <ul><li>CRM &amp; executive support</li><li>Content QA review</li><li>Research &amp; admin</li></ul></article>
+    <article class="card"><p class="num">04</p><h3>Translation AR ⇄ EN</h3>
+      <p>Native Arabic and C1 English translation, localization, and AI content QA.</p>
+      <ul><li>Translation &amp; LQA</li><li>Localization</li><li>AI content review</li></ul></article>
+  </div>
+</div></section>
+
+<!-- 3 SELECTED WORK -->
+<section id="work" class="alt"><div class="wrap">
+  <div class="sec-head"><p class="eyebrow">02 — Selected Work</p><h2>Selected work</h2>
+  <p>Real projects and templates — open the live site or watch the videos below.</p></div>
+  <div class="grid g3">
+    <article class="work"><img src="covers/cover_web_design.jpg" alt="Nexus Leads Solutions website">
+      <div class="body"><p class="tag">Web Design · Live</p><h3>Nexus Leads Solutions</h3>
+      <p>Responsive B2B agency website built for US &amp; Canada clients.</p>
+      <a class="link" href="https://nexus-leads-solutions-bpo.netlify.app/" target="_blank" rel="noopener">Open live site ↗</a></div></article>
+    <article class="work"><img src="mockups/mockup_cleaning_website.jpg" alt="Cleaning services website template">
+      <div class="body"><p class="tag">Web Design</p><h3>Cleaning Services Template</h3>
+      <p>Modern booking UI with transparent packages.</p></div></article>
+    <article class="work"><img src="mockups/mockup_home_services_website.jpg" alt="Home maintenance website template">
+      <div class="body"><p class="tag">Web Design</p><h3>24/7 Home Maintenance</h3>
+      <p>Clean layout for plumbing, AC, electrical &amp; handyman services.</p></div></article>
+    <article class="work"><img src="mockups/mockup_delivery_website.jpg" alt="Express delivery UI template">
+      <div class="body"><p class="tag">Web &amp; Mobile UI</p><h3>Express Delivery UI</h3>
+      <p>Dark-mode courier tracking &amp; dispatch dashboard.</p></div></article>
+    <article class="work"><img src="covers/cover_va_qa.jpg" alt="Virtual assistant and QA">
+      <div class="body"><p class="tag">VA &amp; QA</p><h3>Virtual Assistant &amp; QA Review</h3>
+      <p>Amazon Egypt QA background, CRM &amp; executive support.</p></div></article>
+    <article class="work"><img src="covers/cover_translation_qa.jpg" alt="Arabic English translation and LQA">
+      <div class="body"><p class="tag">Translation</p><h3>Arabic ⇄ English &amp; LQA</h3>
+      <p>Native Arabic &amp; C1 English translation &amp; AI content QA.</p></div></article>
+  </div>
+</div></section>
+
+<!-- 4 VIDEOS -->
+<section id="videos"><div class="wrap">
+  <div class="sec-head"><p class="eyebrow">03 — Video &amp; Voice Over</p><h2>Watch &amp; listen</h2>
+  <p>Explainers, promos, and a voice over showcase — press play.</p></div>
+  <div class="grid g2">
+    <article class="vid">
+      <video controls preload="metadata" src="videos/reference_2_new_logo.mp4"></video>
+      <h3>Whiteboard Explainer Video</h3><p>HD animated explainer for B2B services (16:9).</p></article>
+    <article class="vid">
+      <video controls preload="metadata" src="videos/reference_1_new_logo.mp4"></video>
+      <h3>Agency Promo Video</h3><p>Executive visual presentation with synced narration.</p></article>
+  </div>
+  <div class="grid" style="margin-top:40px">
+    <article class="vid">
+      <video controls preload="metadata" src="videos/Sphinx_Builders_VO_enhanced.mp4"></video>
+      <h3>Voice Over Showcase (AR / EN)</h3><p>Clean, broadcast-mastered commercial audio.</p></article>
+  </div>
+</div></section>
+
+<!-- 5 WEBSITES -->
+<section id="websites" class="alt"><div class="wrap">
+  <div class="sec-head"><p class="eyebrow">04 — Web Design &amp; Templates</p><h2>Websites</h2>
+  <p>From a live agency site to ready-to-adapt service templates.</p></div>
+  <div class="grid g2">
+    <article class="work"><img src="covers/cover_web_design.jpg" alt="Nexus Leads Solutions live agency site">
+      <div class="body"><p class="tag">Live Agency Site</p><h3>Nexus Leads Solutions</h3>
+      <p>Responsive B2B agency website built for US &amp; Canada clients.</p>
+      <a class="link" href="https://nexus-leads-solutions-bpo.netlify.app/" target="_blank" rel="noopener">Open live site ↗</a></div></article>
+    <article class="work"><img src="mockups/mockup_cleaning_website.jpg" alt="Cleaning services website template">
+      <div class="body"><p class="tag">Template</p><h3>Cleaning Services Website</h3>
+      <p>Modern booking UI with transparent packages.</p></div></article>
+    <article class="work"><img src="mockups/mockup_home_services_website.jpg" alt="24/7 home maintenance template">
+      <div class="body"><p class="tag">Template</p><h3>24/7 Home Maintenance</h3>
+      <p>Clean layout for plumbing, AC, electrical &amp; handyman.</p></div></article>
+    <article class="work"><img src="mockups/mockup_delivery_website.jpg" alt="Express delivery web and mobile UI">
+      <div class="body"><p class="tag">Web &amp; Mobile UI</p><h3>Express Delivery UI</h3>
+      <p>Dark-mode courier tracking &amp; dispatch dashboard.</p></div></article>
+  </div>
+</div></section>
+
+<!-- 6 WHY ME -->
+<section id="why"><div class="wrap">
+  <div class="why">
+    <div>
+      <p class="eyebrow">05 — Why Me</p>
+      <h2 style="font-size:clamp(2rem,4.5vw,3rem);margin:14px 0 18px">Detail-obsessed,<br>bilingual by default</h2>
+      <p>I come from quality assurance at Amazon Egypt, so checking the details is not a step in my process — it is the process. Every video, page, and paragraph gets reviewed before it reaches you.</p>
+      <p>And because I work natively in Arabic and at C1 level in English, your content keeps its meaning, tone, and polish in both languages.</p>
+      <div class="cta"><a class="btn btn-primary" href="https://wa.me/201017051237" target="_blank" rel="noopener">Start a Project</a></div>
+    </div>
+    <div>
+      <div class="fact"><b>Amazon Egypt QA</b><span>Quality review background — accuracy, consistency, and clean delivery.</span></div>
+      <div class="fact"><b>Native Arabic · C1 English</b><span>Translation, localization, and voice over that sound native, not translated.</span></div>
+      <div class="fact"><b>Video + Web + Words</b><span>One person for your explainer, your website, and your copy — no hand-offs.</span></div>
+      <div class="fact"><b>Remote, US &amp; Canada friendly</b><span>Async updates and clear communication across time zones.</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 7 RESULTS / REAL WORK -->
+<section id="results" class="alt"><div class="wrap">
+  <div class="sec-head"><p class="eyebrow">06 — Results</p><h2>Real work, real output</h2>
+  <p>No stock promises — here is what is already built, live, and ready to show you.</p></div>
+  <div class="grid g4">
+    <div class="result"><b>1 live site</b><p>Nexus Leads Solutions agency website, live for US &amp; Canada clients.</p></div>
+    <div class="result"><b>3 videos</b><p>Whiteboard explainer, agency promo, and an AR/EN voice over showcase.</p></div>
+    <div class="result"><b>3 templates</b><p>Cleaning, 24/7 home maintenance, and express delivery UI designs.</p></div>
+    <div class="result"><b>2 languages</b><p>Every deliverable available in Arabic and English, QA-reviewed.</p></div>
+  </div>
+</div></section>
+
+<!-- 8 CONTACT -->
+<section id="contact" class="contact"><div class="wrap">
+  <p class="eyebrow">07 — Contact</p>
+  <h2>Let's build something<br><em style="color:var(--rose)">worth showing.</em></h2>
+  <p>Tell me about your project — a video, a website, or content in Arabic and English — and I'll reply with next steps.</p>
+  <div class="cta">
+    <a class="btn btn-primary" href="https://wa.me/201017051237" target="_blank" rel="noopener">WhatsApp Me</a>
+    <a class="btn btn-ghost" href="mailto:rehamaboelftouh4@gmail.com">Send an Email</a>
+  </div>
+  <p class="contact-lines">
+    <a href="mailto:rehamaboelftouh4@gmail.com">rehamaboelftouh4@gmail.com</a><br>
+    <a href="https://wa.me/201017051237" target="_blank" rel="noopener">WhatsApp: +20 101 705 1237</a>
+  </p>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© Reham Abo Elftouh — Video · Voice Over · Web Design · Translation</span>
+  <span><a href="mailto:rehamaboelftouh4@gmail.com">rehamaboelftouh4@gmail.com</a></span>
+</div></footer>
+
+
+<script>
+const AR={
+"Services":"الخدمات","Work":"الشغل","Videos":"الفيديوهات","Websites":"المواقع","Why Me":"ليه أنا","Contact":"تواصل",
+"Video · Voice Over · Web Design · Translation":"فيديو · تعليق صوتي · تصميم مواقع · ترجمة",
+"Reham":"ريهام","Abo Elftouh":"أبو الفتوح",
+"I help businesses look and sound professional — explainer videos, broadcast-quality voice over, elegant websites, and Arabic ⇄ English content that reads native in both languages.":"بساعد الشركات تظهر وتتسمع بشكل احترافي — فيديوهات شرح، تعليق صوتي بجودة إذاعية، مواقع أنيقة، ومحتوى عربي ⇄ إنجليزي يبان أصلي في اللغتين.",
+"Chat on WhatsApp":"كلمني واتساب","View My Work ↓":"شوف شغلي ↓",
+"Native Arabic · C1 English":"عربي أصلي · إنجليزي C1","QA & content background":"خلفية جودة ومحتوى","US & Canada":"أمريكا وكندا","Clients served remotely":"عملاء عن بُعد",
+"01 — Services":"01 — الخدمات","What I can do for you":"أقدر أعملك إيه","Four services, one standard: polished, on-brief, and delivered ready to publish.":"أربع خدمات بمعيار واحد: شغل متقن وحسب المطلوب وجاهز للنشر.",
+"Video & Voice Over":"فيديو وتعليق صوتي","Animated explainers and agency promos with clean, broadcast-mastered narration in Arabic and English.":"فيديوهات شرح متحركة وبروموهات وكالات بتعليق نضيف بجودة إذاعية بالعربي والإنجليزي.",
+"Whiteboard explainers":"شرح وايت بورد","Agency promo videos":"فيديوهات برومو وكالات","Commercial voice over":"تعليق صوتي تجاري",
+"Web Design":"تصميم مواقع","Responsive B2B and service websites with clear packages and booking-ready layouts.":"مواقع شركات وخدمات متجاوبة بباقات واضحة وتصميمات جاهزة للحجز.",
+"Agency websites":"مواقع وكالات","Service templates":"قوالب خدمات","Mobile UI design":"تصميم واجهات موبايل",
+"VA & QA":"مساعدة افتراضية وجودة","Virtual assistance and quality review backed by an Amazon Egypt QA background.":"مساعدة افتراضية ومراجعة جودة بخلفية جودة أمازون مصر.",
+"CRM & executive support":"دعم CRM وتنفيذي","Content QA review":"مراجعة جودة محتوى","Research & admin":"بحث وإدارة",
+"Translation AR ⇄ EN":"ترجمة عربي ⇄ إنجليزي","Native Arabic and C1 English translation, localization, and AI content QA.":"ترجمة عربي أصلي وإنجليزي C1 وتوطين ومراجعة محتوى ذكاء اصطناعي.",
+"Translation & LQA":"ترجمة ومراجعة لغوية","Localization":"توطين","AI content review":"مراجعة محتوى ذكاء اصطناعي",
+"02 — Selected Work":"02 — شغل مختار","Selected work":"شغل مختار","Real projects and templates — open the live site or watch the videos below.":"مشاريع وقوالب حقيقية — افتح الموقع الحي أو شوف الفيديوهات تحت.",
+"Web Design · Live":"تصميم مواقع · حي","Responsive B2B agency website built for US & Canada clients.":"موقع وكالة متجاوب لعملاء أمريكا وكندا.","Open live site ↗":"افتح الموقع الحي ↗",
+"Cleaning Services Template":"قالب خدمات تنظيف","Modern booking UI with transparent packages.":"واجهة حجز عصرية بباقات شفافة.",
+"24/7 Home Maintenance":"صيانة منزلية 24/7","Clean layout for plumbing, AC, electrical & handyman services.":"تصميم نضيف للسباكة والتكييف والكهرباء والصيانة.",
+"Web & Mobile UI":"واجهة ويب وموبايل","Express Delivery UI":"واجهة توصيل سريع","Dark-mode courier tracking & dispatch dashboard.":"لوحة تتبع وإرسال مندوبين بالوضع الليلي.",
+"VA & QA":"مساعدة وجودة","Virtual Assistant & QA Review":"مساعدة افتراضية ومراجعة جودة","Amazon Egypt QA background, CRM & executive support.":"خلفية جودة أمازون مصر ودعم CRM وتنفيذي.",
+"Translation":"ترجمة","Arabic ⇄ English & LQA":"عربي ⇄ إنجليزي ومراجعة لغوية","Native Arabic & C1 English translation & AI content QA.":"ترجمة عربي أصلي وإنجليزي C1 ومراجعة محتوى ذكاء اصطناعي.",
+"03 — Video & Voice Over":"03 — فيديو وتعليق صوتي","Watch & listen":"شوف واسمع","Explainers, promos, and a voice over showcase — press play.":"شرح وبروموهات وعرض تعليق صوتي — دوس تشغيل.",
+"Whiteboard Explainer Video":"فيديو شرح وايت بورد","HD animated explainer for B2B services (16:9).":"شرح متحرك HD لخدمات الشركات (16:9).",
+"Agency Promo Video":"فيديو برومو وكالة","Executive visual presentation with synced narration.":"عرض بصري تنفيذي بتعليق متزامن.",
+"Voice Over Showcase (AR / EN)":"عرض تعليق صوتي (عربي / إنجليزي)","Clean, broadcast-mastered commercial audio.":"صوت تجاري نضيف بجودة إذاعية.",
+"04 — Web Design & Templates":"04 — تصميم مواقع وقوالب","From a live agency site to ready-to-adapt service templates.":"من موقع وكالة حي لقوالب خدمات جاهزة للتعديل.",
+"Live Agency Site":"موقع وكالة حي","Template":"قالب","Cleaning Services Website":"موقع خدمات تنظيف","Clean layout for plumbing, AC, electrical & handyman.":"تصميم نضيف للسباكة والتكييف والكهرباء والصيانة.",
+"05 — Why Me":"05 — ليه أنا","Detail-obsessed,":"مهووسة بالتفاصيل،","bilingual by default":"وثنائية اللغة أصلًا",
+"I come from quality assurance at Amazon Egypt, so checking the details is not a step in my process — it is the process. Every video, page, and paragraph gets reviewed before it reaches you.":"أنا جاية من ضمان الجودة في أمازون مصر، فمراجعة التفاصيل مش خطوة في شغلي — هي الشغل نفسه. كل فيديو وصفحة وفقرة بتتراجع قبل ما توصلك.",
+"And because I work natively in Arabic and at C1 level in English, your content keeps its meaning, tone, and polish in both languages.":"ولأني بشتغل بالعربي كلغة أصلية والإنجليزي مستوى C1، محتواك بيحافظ على معناه ونبرته ولمعانه في اللغتين.",
+"Start a Project":"ابدأ مشروع","Amazon Egypt QA":"جودة أمازون مصر","Quality review background — accuracy, consistency, and clean delivery.":"خلفية مراجعة جودة — دقة واتساق وتسليم نضيف.",
+"Native Arabic · C1 English":"عربي أصلي · إنجليزي C1","Translation, localization, and voice over that sound native, not translated.":"ترجمة وتوطين وتعليق صوتي يبان أصلي مش مترجم.",
+"Video + Web + Words":"فيديو + ويب + كلمات","One person for your explainer, your website, and your copy — no hand-offs.":"شخص واحد لشرحك وموقعك ونصوصك — من غير تسليمات بين ناس.",
+"Remote, US & Canada friendly":"عن بُعد، مناسب لأمريكا وكندا","Async updates and clear communication across time zones.":"تحديثات وتواصل واضح عبر المناطق الزمنية.",
+"06 — Results":"06 — النتائج","Real work, real output":"شغل حقيقي، نتائج حقيقية","No stock promises — here is what is already built, live, and ready to show you.":"من غير وعود جاهزة — ده اللي اتبنى وحي وجاهز أوريهولك.",
+"1 live site":"موقع حي واحد","Nexus Leads Solutions agency website, live for US & Canada clients.":"موقع وكالة Nexus Leads Solutions حي لعملاء أمريكا وكندا.",
+"3 videos":"3 فيديوهات","Whiteboard explainer, agency promo, and an AR/EN voice over showcase.":"شرح وايت بورد وبرومو وكالة وعرض تعليق صوتي عربي/إنجليزي.",
+"3 templates":"3 قوالب","Cleaning, 24/7 home maintenance, and express delivery UI designs.":"تصميمات تنظيف وصيانة منزلية 24/7 وتوصيل سريع.",
+"2 languages":"لغتين","Every deliverable available in Arabic and English, QA-reviewed.":"كل تسليم متاح بالعربي والإنجليزي ومراجع جودة.",
+"07 — Contact":"07 — تواصل","Let's build something":"يلا نبني حاجة","worth showing.":"تستاهل تتشاف.",
+"Tell me about your project — a video, a website, or content in Arabic and English — and I'll reply with next steps.":"قولي عن مشروعك — فيديو أو موقع أو محتوى بالعربي والإنجليزي — وهرد عليك بالخطوات الجاية.",
+"WhatsApp Me":"كلمني واتساب","Send an Email":"ابعت إيميل","© Reham Abo Elftouh — Video · Voice Over · Web Design · Translation":"© ريهام أبو الفتوح — فيديو · تعليق صوتي · تصميم مواقع · ترجمة",
+"About Me":"عني",
+"Professional background, experience, and qualifications.":"الخلفية المهنية والخبرة والمؤهلات.",
+"I am Reham Abo Elftouh, a bilingual creator and freelancer working in video, voice over, web design, virtual assistance, QA, and Arabic ⇄ English translation.":"أنا ريهام أبو الفتوح، صانعة محتوى وفريلانسر ثنائية اللغة بشتغل في الفيديو والتعليق الصوتي وتصميم المواقع والمساعدة الافتراضية والجودة والترجمة عربي ⇄ إنجليزي.",
+"Investigation Specialist at Amazon Egypt since May 2023, resolving complex product-detail-page abuse cases end to end: identifying the defect, correcting it, and coaching colleagues as the point of contact for quality. Earlier quality review and customer service at Concentrix, plus digital marketing, recruitment screening and procurement. Also freelance virtual assistant for US clients and founder of Aurelia House. Native Arabic, English C1.":"أخصائية تحقيقات في أمازون مصر من مايو 2023، بحل قضايا إساءة صفحات تفاصيل المنتجات المعقدة من الأول للآخر: تحديد العيب وتصحيحه وتدريب الزملاء كنقطة تواصل للجودة. قبلها مراجعة جودة وخدمة عملاء في Concentrix، وكمان تسويق رقمي وفرز توظيف ومشتريات. وكمان مساعدة افتراضية فريلانس لعملاء في أمريكا ومؤسسة Aurelia House. عربي أصلي وإنجليزي C1.",
+"Professional Background":"الخلفية المهنية",
+"Core Competencies":"الكفاءات الأساسية",
+"Experience":"الخبرة",
+"Education & Certifications":"التعليم والشهادات",
+"Investigation & Case Resolution":"التحقيقات وحل القضايا",
+"Compliance & Policy Review":"مراجعة الامتثال والسياسات",
+"Quality Assurance & Defect Review":"ضمان الجودة ومراجعة العيوب",
+"Coaching & Team Support":"التدريب ودعم الفريق",
+"Customer Service":"خدمة العملاء",
+"Conflict Resolution":"حل النزاعات",
+"Virtual Assistance":"المساعدة الافتراضية",
+"Email & Calendar Management":"إدارة الإيميل والتقويم",
+"Executive Support":"الدعم التنفيذي",
+"Client Communication":"التواصل مع العملاء",
+"CRM & Data Entry":"CRM وإدخال البيانات",
+"Content Creation & Story Writing":"صناعة المحتوى وكتابة القصص",
+"Arabic-English Translation":"الترجمة عربي-إنجليزي",
+"Social Media Moderation":"إدارة السوشيال ميديا",
+"Digital Marketing & Lead Generation":"التسويق الرقمي وتوليد العملاء",
+"Telemarketing & Candidate Screening":"التسويق الهاتفي وفرز المرشحين",
+"Procurement & Vendor Coordination":"المشتريات وتنسيق الموردين",
+"Website Creation":"إنشاء المواقع",
+"Voice Over":"التعليق الصوتي",
+"Online Publishing":"النشر الإلكتروني",
+"Remote Collaboration":"التعاون عن بُعد",
+"May 2023 — Present":"مايو 2023 — حتى الآن",
+"2026 — Present":"2026 — حتى الآن",
+"2023 — Present":"2023 — حتى الآن",
+"5 Months":"5 شهور",
+"Apr 2022 — Apr 2023":"أبريل 2022 — أبريل 2023",
+"Nov 2021 — Feb 2022":"نوفمبر 2021 — فبراير 2022",
+"Jul 2021 — Oct 2021":"يوليو 2021 — أكتوبر 2021",
+"May 2021 — 2024":"مايو 2021 — 2024",
+"Investigation Specialist":"أخصائية تحقيقات",
+"Amazon Egypt, Alexandria, Egypt":"أمازون مصر، الإسكندرية، مصر",
+"Resolve complex product-detail-page (PDP) abuse cases, identifying the error and fixing it; warn or notify the seller responsible; serve as POC for quality and defects; analyse errors, correct defects and coach colleagues to prevent recurrence.":"حل قضايا إساءة صفحات تفاصيل المنتجات (PDP) المعقدة وتحديد الخطأ وإصلاحه؛ تحذير أو إخطار البائع المسؤول؛ نقطة تواصل للجودة والعيوب؛ تحليل الأخطاء وتصحيح العيوب وتدريب الزملاء لمنع تكرارها.",
+"Founder — Content Creator & Story Writer":"المؤسسة — صانعة محتوى وكاتبة قصص",
+"Aurelia House (Startup)":"Aurelia House (شركة ناشئة)",
+"Write stories and create content; publish books and planners online; manage online presence, promotion and audience engagement.":"كتابة القصص وصناعة المحتوى؛ نشر الكتب والبلانرز أونلاين؛ إدارة الحضور الرقمي والترويج وتفاعل الجمهور.",
+"Project Contributor":"مساهمة في المشروع",
+"Nexus Leads Solutions (Early-Stage Project)":"Nexus Leads Solutions (مشروع في مرحلة مبكرة)",
+"Contribute to an early-stage lead-generation project, supporting client communication and outreach; assist with follow-up and workflow organisation as the project develops.":"المساهمة في مشروع توليد عملاء في مرحلة مبكرة ودعم التواصل مع العملاء والتواصل الخارجي؛ المساعدة في المتابعة وتنظيم سير العمل مع تطور المشروع.",
+"Digital Services Freelancer":"فريلانسر خدمات رقمية",
+"Remote":"عن بُعد",
+"Create websites and provide voice-over services for online clients; content creation, story writing, Arabic-English translation and social media support; online publishing and remote communication.":"إنشاء مواقع وتقديم خدمات تعليق صوتي لعملاء أونلاين؛ صناعة محتوى وكتابة قصص وترجمة عربي-إنجليزي ودعم سوشيال ميديا؛ نشر إلكتروني وتواصل عن بُعد.",
+"Virtual Assistant":"مساعدة افتراضية",
+"US Client (Remote)":"عميل في أمريكا (عن بُعد)",
+"Managed email correspondence, scheduling, documentation and executive support.":"إدارة مراسلات الإيميل والجدولة والتوثيق والدعم التنفيذي.",
+"Concentrix, Alexandria, Egypt":"Concentrix، الإسكندرية، مصر",
+"Handled customer inquiries and resolved issues in a timely manner; updated customer records and communication flows using CRM; acted as delegate for the team leader and supported quality tasks.":"التعامل مع استفسارات العملاء وحل المشاكل في وقت مناسب؛ تحديث سجلات العملاء وتدفقات التواصل باستخدام CRM؛ نائبة قائد الفريق ودعم مهام الجودة.",
+"Telemarketing & Recruitment Agent":"وكيلة تسويق هاتفي وتوظيف",
+"Proper Business Solution (PBS), Alexandria, Egypt":"Proper Business Solution (PBS)، الإسكندرية، مصر",
+"Sourced, cold-called and screened contacts to generate leads; assessed applicants' English fluency in preliminary screenings.":"البحث والاتصال البارد وفرز جهات الاتصال لتوليد عملاء؛ تقييم طلاقة إنجليزي المتقدمين في الفرز الأولي.",
+"Vice President of Procurement Team":"نائبة رئيس فريق المشتريات",
+"Rakha Pharma, Alexandria, Egypt":"Rakha Pharma، الإسكندرية، مصر",
+"Managed vendor and supplier relationships and coordinated procurement cycles.":"إدارة علاقات البائعين والموردين وتنسيق دورات المشتريات.",
+"Digital Marketing & Social Media Moderator":"تسويق رقمي وإدارة سوشيال ميديا",
+"Belleni Company, Alexandria, Egypt":"شركة Belleni، الإسكندرية، مصر",
+"Managed social media channels, community engagement and content publishing; supported lead-generation campaigns and grew organic reach.":"إدارة قنوات السوشيال ميديا وتفاعل المجتمع ونشر المحتوى؛ دعم حملات توليد العملاء وتنمية الوصول العضوي.",
+"Bachelor of Science in Botany and Microbiology":"بكالوريوس علوم في النبات والميكروبيولوجي",
+"Kafr Elsheikh University, Kafr Elsheikh, Egypt · 2017 — 2021":"جامعة كفر الشيخ، كفر الشيخ، مصر · 2017 — 2021",
+"Arabic Quality Assurance Lead — Qualification":"قائدة ضمان جودة عربي — تأهيل",
+"SME Careers (SuperAnnotate) · Dec 2026":"SME Careers (SuperAnnotate) · ديسمبر 2026",
+"Passed the qualification exam and interview for QA Lead on Arabic AI-training data. Qualified and awaiting project assignment.":"اجتياز امتحان التأهيل والمقابلة لقائدة جودة على بيانات تدريب ذكاء اصطناعي عربية. مؤهلة وفي انتظار إسناد مشروع."
+};
+let lang='en';const orig=new Map();
+function walk(n){if(n.nodeType===3){const t=n.textContent.trim();if(t&&AR[t]){if(!orig.has(n))orig.set(n,n.textContent);}}else if(n.nodeType===1&&n.tagName!=='SCRIPT'&&n.tagName!=='STYLE'){[...n.childNodes].forEach(walk)}}
+walk(document.body);
+function toggleLang(){lang=lang==='en'?'ar':'en';document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';orig.forEach((en,node)=>{const t=en.trim();node.textContent=lang==='ar'?en.replace(t,AR[t]):en});document.title=lang==='ar'?'ريهام أبو الفتوح — فيديو وتعليق صوتي وتصميم مواقع وترجمة':'Reham Abo Elftouh — Video, Voice Over, Web Design & Translation';}
+</script>
+</body>
+</html>
+
